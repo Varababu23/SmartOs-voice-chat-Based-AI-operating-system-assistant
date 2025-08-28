@@ -1,0 +1,5 @@
+[
+  {"test_name": "Open Notepad", "command": "open notepad app", "tier": "easy"},
+  {"test_name": "Write File", "command": "write file with content", "tier": "medium"},
+  {"test_name": "Connect WiFi", "command": "connect to office wifi", "tier": "easy"}
+]
